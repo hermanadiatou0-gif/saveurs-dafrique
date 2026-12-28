@@ -4,7 +4,7 @@ Application de commande de mets africains (**Espace Client** + **Espace Administ
 
 ## 📥 Télécharger l’APK (v1.0.0)
 
-**[➡️ Télécharger directement `SaveursDAfrique.apk` (502 Ko)](https://github.com/hermanadiatou0-gif/saveurs-dafrique/releases/latest/download/SaveursDAfrique.apk)**
+**[➡️ Télécharger directement `SaveursDAfrique.apk` (502 Ko)](https://github.com/hermanadiatou0-gif/saveurs-dafrique/raw/main/dist/SaveursDAfrique.apk)**
 
 - **Package** : `bf.saveursdafrique.app`
 - **Compatibilité** : Android 7.0 à 15+ (API 24–35)

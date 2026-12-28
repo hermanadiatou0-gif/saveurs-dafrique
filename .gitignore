@@ -2,5 +2,6 @@ build/
 *.jks
 *.keystore
 *.apk
+!dist/SaveursDAfrique.apk
 *.idsig
 .DS_Store
